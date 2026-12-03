@@ -30,7 +30,7 @@
 
 **Диаграмма классов:**
 
-![Диаграмма классов](Validation_1.svg)
+![Диаграмма классов](diagrams/Validation_1.svg)
 
 #### Задача 2: Разделение ответственности класса
 
@@ -61,7 +61,7 @@ Downloading image: https://example.com/photo.png
 
 **Диаграмма классов:**
 
-![Диаграмма классов](ImageHelper.svg)
+![Диаграмма классов](diagrams/ImageHelper.svg)
 
 #### Задача 3: Изменение способа журналирования
 
@@ -79,7 +79,7 @@ Downloading image: https://example.com/photo.png
 
 **Диаграмма классов:**
 
-![Диаграмма классов](SMTPmailer.svg)
+![Диаграмма классов](diagrams/SMTPmailer.svg)
 
 #### Задача 4: Сохранение объектов различных типов
 
