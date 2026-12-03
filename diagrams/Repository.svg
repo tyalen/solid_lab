@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="904pt" height="216pt" viewBox="0.00 0.00 904.00 216.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 211.6)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-211.6 899.7,-211.6 899.7,4 -4,4"/>
+<!-- AbstractEntity -->
+<g id="node1" class="node">
+<title>AbstractEntity</title>
+<polygon fill="none" stroke="black" points="320.59,-140.7 320.59,-207.1 556.4,-207.1 556.4,-140.7 320.59,-140.7"/>
+<text xml:space="preserve" text-anchor="middle" x="438.49" y="-190.5" font-family="Arial" font-size="14.00">AbstractEntity</text>
+<text xml:space="preserve" text-anchor="middle" x="438.49" y="-173.7" font-family="Arial" font-size="14.00">{abstract}</text>
+<polyline fill="none" stroke="black" points="320.59,-165.5 556.4,-165.5"/>
+<text xml:space="preserve" text-anchor="start" x="328.59" y="-148.9" font-family="Arial" font-size="14.00">+ PerformSaveActions(): void const</text>
+</g>
+<!-- AccountEntity -->
+<g id="node2" class="node">
+<title>AccountEntity</title>
+<polygon fill="none" stroke="black" points="0,-0.5 0,-91.7 294.98,-91.7 294.98,-0.5 0,-0.5"/>
+<text xml:space="preserve" text-anchor="middle" x="147.49" y="-75.1" font-family="Arial" font-size="14.00">AccountEntity</text>
+<polyline fill="none" stroke="black" points="0,-66.9 294.98,-66.9"/>
+<text xml:space="preserve" text-anchor="middle" x="147.49" y="-50.3" font-family="Arial" font-size="14.00">- login: string</text>
+<polyline fill="none" stroke="black" points="0,-42.1 294.98,-42.1"/>
+<text xml:space="preserve" text-anchor="start" x="8" y="-25.5" font-family="Arial" font-size="14.00">+ AccountEntity(accountLogin: const string&amp;)</text>
+<text xml:space="preserve" text-anchor="start" x="8" y="-8.7" font-family="Arial" font-size="14.00">+ PerformSaveActions(): void const</text>
+</g>
+<!-- AccountEntity&#45;&gt;AbstractEntity -->
+<g id="edge1" class="edge">
+<title>AccountEntity-&gt;AbstractEntity</title>
+<path fill="none" stroke="black" d="M251.73,-92.16C284.84,-106.48 321.06,-122.14 352.72,-135.82"/>
+<polygon fill="none" stroke="black" points="351.31,-139.03 361.88,-139.78 354.09,-132.6 351.31,-139.03"/>
+</g>
+<!-- RoleEntity -->
+<g id="node3" class="node">
+<title>RoleEntity</title>
+<polygon fill="none" stroke="black" points="313.2,-0.5 313.2,-91.7 563.79,-91.7 563.79,-0.5 313.2,-0.5"/>
+<text xml:space="preserve" text-anchor="middle" x="438.49" y="-75.1" font-family="Arial" font-size="14.00">RoleEntity</text>
+<polyline fill="none" stroke="black" points="313.2,-66.9 563.79,-66.9"/>
+<text xml:space="preserve" text-anchor="middle" x="438.49" y="-50.3" font-family="Arial" font-size="14.00">- name: string</text>
+<polyline fill="none" stroke="black" points="313.2,-42.1 563.79,-42.1"/>
+<text xml:space="preserve" text-anchor="start" x="321.2" y="-25.5" font-family="Arial" font-size="14.00">+ RoleEntity(roleName: const string&amp;)</text>
+<text xml:space="preserve" text-anchor="start" x="321.2" y="-8.7" font-family="Arial" font-size="14.00">+ PerformSaveActions(): void const</text>
+</g>
+<!-- RoleEntity&#45;&gt;AbstractEntity -->
+<g id="edge2" class="edge">
+<title>RoleEntity-&gt;AbstractEntity</title>
+<path fill="none" stroke="black" d="M438.49,-92.16C438.49,-104.11 438.49,-117 438.49,-128.89"/>
+<polygon fill="none" stroke="black" points="434.99,-128.87 438.49,-138.87 441.99,-128.87 434.99,-128.87"/>
+</g>
+<!-- Repository -->
+<g id="node4" class="node">
+<title>Repository</title>
+<polygon fill="none" stroke="black" points="581.29,-21.3 581.29,-70.9 895.7,-70.9 895.7,-21.3 581.29,-21.3"/>
+<text xml:space="preserve" text-anchor="middle" x="738.49" y="-54.3" font-family="Arial" font-size="14.00">Repository</text>
+<polyline fill="none" stroke="black" points="581.29,-46.1 895.7,-46.1"/>
+<text xml:space="preserve" text-anchor="start" x="589.29" y="-29.5" font-family="Arial" font-size="14.00">+ Save(entity: const AbstractEntity&amp;): void const</text>
+</g>
+<!-- Repository&#45;&gt;AbstractEntity -->
+<g id="edge3" class="edge">
+<title>Repository-&gt;AbstractEntity</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M680.65,-71.36C636.92,-89.69 576.14,-115.18 526.41,-136.03"/>
+<polygon fill="black" stroke="black" points="517.42,-139.8 524.9,-131.78 520.91,-138.34 526.64,-135.93 526.64,-135.93 526.64,-135.93 520.91,-138.34 528.38,-140.08 517.42,-139.8"/>
+<text xml:space="preserve" text-anchor="middle" x="590.06" y="-113.2" font-family="Arial" font-size="10.00">uses</text>
+</g>
+</g>
+</svg>
