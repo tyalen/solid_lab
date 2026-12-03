@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="552pt" height="303pt" viewBox="0.00 0.00 552.00 303.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 299.2)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-299.2 548.07,-299.2 548.07,4 -4,4"/>
+<!-- Product -->
+<g id="node1" class="node">
+<title>Product</title>
+<polygon fill="none" stroke="black" points="185.53,-203.5 185.53,-294.7 357.54,-294.7 357.54,-203.5 185.53,-203.5"/>
+<text xml:space="preserve" text-anchor="middle" x="271.54" y="-278.1" font-family="Arial" font-size="14.00">Product</text>
+<polyline fill="none" stroke="black" points="185.53,-269.9 357.54,-269.9"/>
+<text xml:space="preserve" text-anchor="middle" x="271.54" y="-253.3" font-family="Arial" font-size="14.00">- price: int</text>
+<polyline fill="none" stroke="black" points="185.53,-245.1 357.54,-245.1"/>
+<text xml:space="preserve" text-anchor="start" x="193.53" y="-228.5" font-family="Arial" font-size="14.00">+ Product(initialPrice: int)</text>
+<text xml:space="preserve" text-anchor="start" x="193.53" y="-211.7" font-family="Arial" font-size="14.00">+ GetPrice(): int</text>
+</g>
+<!-- IProductValidator -->
+<g id="node2" class="node">
+<title>IProductValidator</title>
+<polygon fill="none" stroke="black" points="140,-88.1 140,-154.5 403.07,-154.5 403.07,-88.1 140,-88.1"/>
+<text xml:space="preserve" text-anchor="middle" x="271.54" y="-137.9" font-family="Arial" font-size="14.00">«interface»</text>
+<text xml:space="preserve" text-anchor="middle" x="271.54" y="-121.1" font-family="Arial" font-size="14.00">IProductValidator</text>
+<polyline fill="none" stroke="black" points="140,-112.9 403.07,-112.9"/>
+<text xml:space="preserve" text-anchor="start" x="148" y="-96.3" font-family="Arial" font-size="14.00">+ IsValid(product: const Product&amp;): bool</text>
+</g>
+<!-- IProductValidator&#45;&gt;Product -->
+<g id="edge3" class="edge">
+<title>IProductValidator-&gt;Product</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M271.54,-154.7C271.54,-166.07 271.54,-179.2 271.54,-191.95"/>
+<polygon fill="black" stroke="black" points="271.54,-201.8 267.04,-191.8 271.54,-198.01 271.54,-191.8 271.54,-191.8 271.54,-191.8 271.54,-198.01 276.04,-191.8 271.54,-201.8"/>
+<text xml:space="preserve" text-anchor="middle" x="282.1" y="-176" font-family="Arial" font-size="10.00">uses</text>
+</g>
+<!-- DefaultValidator -->
+<g id="node3" class="node">
+<title>DefaultValidator</title>
+<polygon fill="none" stroke="black" points="0,-0.5 0,-50.1 263.07,-50.1 263.07,-0.5 0,-0.5"/>
+<text xml:space="preserve" text-anchor="middle" x="131.54" y="-33.5" font-family="Arial" font-size="14.00">DefaultValidator</text>
+<polyline fill="none" stroke="black" points="0,-25.3 263.07,-25.3"/>
+<text xml:space="preserve" text-anchor="start" x="8" y="-8.7" font-family="Arial" font-size="14.00">+ IsValid(product: const Product&amp;): bool</text>
+</g>
+<!-- DefaultValidator&#45;&gt;IProductValidator -->
+<g id="edge1" class="edge">
+<title>DefaultValidator-&gt;IProductValidator</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M167.59,-50.51C181.54,-59.88 197.87,-70.84 213.4,-81.27"/>
+<polygon fill="none" stroke="black" points="211.43,-84.16 221.68,-86.83 215.33,-78.35 211.43,-84.16"/>
+</g>
+<!-- CustomerServiceValidator -->
+<g id="node4" class="node">
+<title>CustomerServiceValidator</title>
+<polygon fill="none" stroke="black" points="281,-0.5 281,-50.1 544.07,-50.1 544.07,-0.5 281,-0.5"/>
+<text xml:space="preserve" text-anchor="middle" x="412.54" y="-33.5" font-family="Arial" font-size="14.00">CustomerServiceValidator</text>
+<polyline fill="none" stroke="black" points="281,-25.3 544.07,-25.3"/>
+<text xml:space="preserve" text-anchor="start" x="289" y="-8.7" font-family="Arial" font-size="14.00">+ IsValid(product: const Product&amp;): bool</text>
+</g>
+<!-- CustomerServiceValidator&#45;&gt;IProductValidator -->
+<g id="edge2" class="edge">
+<title>CustomerServiceValidator-&gt;IProductValidator</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M376.22,-50.51C362.04,-59.97 345.41,-71.05 329.64,-81.56"/>
+<polygon fill="none" stroke="black" points="328.12,-78.37 321.74,-86.83 332,-84.2 328.12,-78.37"/>
+</g>
+</g>
+</svg>
