@@ -48,6 +48,21 @@
 
 *Соблюдаемый принцип: SRP.*
 
+**Результат выполнения программы:**
+```text
+Saving image: photo.png
+Deleting duplicate images
+Deleted images: 0
+Resizing image: photo.png to 600x400
+Inverting colors: photo.png
+Setting image: photo.png for account: student
+Downloading image: https://example.com/photo.png
+```
+
+**Диаграмма классов:**
+
+![Диаграмма классов](ImageHelper.svg)
+
 #### Задача 3: Изменение способа журналирования
 
 **Проблема:** класс `SmtpMailer` напрямую зависит от конкретного класса `Logger`, который записывает информацию в текстовый файл. При необходимости изменить способ хранения журналов, например использовать базу данных вместо файла, приходится изменять класс `SmtpMailer`, хотя журналирование не является его основной ответственностью.
