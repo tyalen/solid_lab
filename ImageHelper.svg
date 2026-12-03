@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2118pt" height="216pt" viewBox="0.00 0.00 2118.00 216.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 211.6)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-211.6 2113.83,-211.6 2113.83,4 -4,4"/>
+<!-- Image -->
+<g id="node1" class="node">
+<title>Image</title>
+<polygon fill="none" stroke="black" points="602.13,-115.9 602.13,-207.1 834.06,-207.1 834.06,-115.9 602.13,-115.9"/>
+<text xml:space="preserve" text-anchor="middle" x="718.09" y="-190.5" font-family="Arial" font-size="14.00">Image</text>
+<polyline fill="none" stroke="black" points="602.13,-182.3 834.06,-182.3"/>
+<text xml:space="preserve" text-anchor="middle" x="718.09" y="-165.7" font-family="Arial" font-size="14.00">- path: string</text>
+<polyline fill="none" stroke="black" points="602.13,-157.5 834.06,-157.5"/>
+<text xml:space="preserve" text-anchor="start" x="610.13" y="-140.9" font-family="Arial" font-size="14.00">+ Image(imagePath: const string&amp;)</text>
+<text xml:space="preserve" text-anchor="start" x="610.13" y="-124.1" font-family="Arial" font-size="14.00">+ GetPath(): string</text>
+</g>
+<!-- Account -->
+<g id="node2" class="node">
+<title>Account</title>
+<polygon fill="none" stroke="black" points="1273.11,-115.9 1273.11,-207.1 1533.08,-207.1 1533.08,-115.9 1273.11,-115.9"/>
+<text xml:space="preserve" text-anchor="middle" x="1403.09" y="-190.5" font-family="Arial" font-size="14.00">Account</text>
+<polyline fill="none" stroke="black" points="1273.11,-182.3 1533.08,-182.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1403.09" y="-165.7" font-family="Arial" font-size="14.00">- login: string</text>
+<polyline fill="none" stroke="black" points="1273.11,-157.5 1533.08,-157.5"/>
+<text xml:space="preserve" text-anchor="start" x="1281.11" y="-140.9" font-family="Arial" font-size="14.00">+ Account(accountLogin: const string&amp;)</text>
+<text xml:space="preserve" text-anchor="start" x="1281.11" y="-124.1" font-family="Arial" font-size="14.00">+ GetLogin(): string</text>
+</g>
+<!-- ImageStorage -->
+<g id="node3" class="node">
+<title>ImageStorage</title>
+<polygon fill="none" stroke="black" points="0,-0.5 0,-66.9 280.19,-66.9 280.19,-0.5 0,-0.5"/>
+<text xml:space="preserve" text-anchor="middle" x="140.09" y="-50.3" font-family="Arial" font-size="14.00">ImageStorage</text>
+<polyline fill="none" stroke="black" points="0,-42.1 280.19,-42.1"/>
+<text xml:space="preserve" text-anchor="start" x="8" y="-25.5" font-family="Arial" font-size="14.00">+ Save(image: const Image&amp;): void {static}</text>
+<text xml:space="preserve" text-anchor="start" x="8" y="-8.7" font-family="Arial" font-size="14.00">+ DeleteDuplicates(): int {static}</text>
+</g>
+<!-- ImageStorage&#45;&gt;Image -->
+<g id="edge1" class="edge">
+<title>ImageStorage-&gt;Image</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M280.47,-65.52C283.37,-66.15 286.25,-66.78 289.09,-67.4 390.67,-89.57 505.81,-114.55 591.21,-133.05"/>
+<polygon fill="black" stroke="black" points="600.81,-135.13 590.09,-137.41 597.12,-134.32 591.04,-133.01 591.04,-133.01 591.04,-133.01 597.12,-134.32 591.99,-128.61 600.81,-135.13"/>
+<text xml:space="preserve" text-anchor="middle" x="429.35" y="-88.4" font-family="Arial" font-size="10.00">uses</text>
+</g>
+<!-- ImageResizer -->
+<g id="node4" class="node">
+<title>ImageResizer</title>
+<polygon fill="none" stroke="black" points="298.19,-8.9 298.19,-58.5 734,-58.5 734,-8.9 298.19,-8.9"/>
+<text xml:space="preserve" text-anchor="middle" x="516.09" y="-41.9" font-family="Arial" font-size="14.00">ImageResizer</text>
+<polyline fill="none" stroke="black" points="298.19,-33.7 734,-33.7"/>
+<text xml:space="preserve" text-anchor="start" x="306.19" y="-17.1" font-family="Arial" font-size="14.00">+ Resize(image: const Image&amp;, height: int, width: int): Image {static}</text>
+</g>
+<!-- ImageResizer&#45;&gt;Image -->
+<g id="edge2" class="edge">
+<title>ImageResizer-&gt;Image</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M555.04,-58.96C578.11,-73.32 608.24,-92.09 636.31,-109.57"/>
+<polygon fill="black" stroke="black" points="644.7,-114.79 633.84,-113.33 641.49,-112.8 636.22,-109.51 636.22,-109.51 636.22,-109.51 641.49,-112.8 638.59,-105.69 644.7,-114.79"/>
+<text xml:space="preserve" text-anchor="middle" x="621.6" y="-88.4" font-family="Arial" font-size="10.00">uses</text>
+</g>
+<!-- ImageColorInverter -->
+<g id="node5" class="node">
+<title>ImageColorInverter</title>
+<polygon fill="none" stroke="black" points="751.61,-8.9 751.61,-58.5 1088.58,-58.5 1088.58,-8.9 751.61,-8.9"/>
+<text xml:space="preserve" text-anchor="middle" x="920.09" y="-41.9" font-family="Arial" font-size="14.00">ImageColorInverter</text>
+<polyline fill="none" stroke="black" points="751.61,-33.7 1088.58,-33.7"/>
+<text xml:space="preserve" text-anchor="start" x="759.61" y="-17.1" font-family="Arial" font-size="14.00">+ InvertColors(image: const Image&amp;): Image {static}</text>
+</g>
+<!-- ImageColorInverter&#45;&gt;Image -->
+<g id="edge3" class="edge">
+<title>ImageColorInverter-&gt;Image</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M881.15,-58.96C858.07,-73.32 827.95,-92.09 799.88,-109.57"/>
+<polygon fill="black" stroke="black" points="791.48,-114.79 797.59,-105.69 794.69,-112.8 799.97,-109.51 799.97,-109.51 799.97,-109.51 794.69,-112.8 802.35,-113.33 791.48,-114.79"/>
+<text xml:space="preserve" text-anchor="middle" x="847.75" y="-88.4" font-family="Arial" font-size="10.00">uses</text>
+</g>
+<!-- AccountPictureService -->
+<g id="node6" class="node">
+<title>AccountPictureService</title>
+<polygon fill="none" stroke="black" points="1106.2,-8.9 1106.2,-58.5 1699.99,-58.5 1699.99,-8.9 1106.2,-8.9"/>
+<text xml:space="preserve" text-anchor="middle" x="1403.09" y="-41.9" font-family="Arial" font-size="14.00">AccountPictureService</text>
+<polyline fill="none" stroke="black" points="1106.2,-33.7 1699.99,-33.7"/>
+<text xml:space="preserve" text-anchor="start" x="1114.2" y="-17.1" font-family="Arial" font-size="14.00">+ SetImageAsAccountPicture(image: const Image&amp;, account: const Account&amp;): Image {static}</text>
+</g>
+<!-- AccountPictureService&#45;&gt;Image -->
+<g id="edge4" class="edge">
+<title>AccountPictureService-&gt;Image</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M1271.02,-58.96C1148.18,-81.51 966.38,-114.9 845.17,-137.16"/>
+<polygon fill="black" stroke="black" points="835.57,-138.93 844.59,-132.69 839.29,-138.24 845.4,-137.12 845.4,-137.12 845.4,-137.12 839.29,-138.24 846.21,-141.55 835.57,-138.93"/>
+<text xml:space="preserve" text-anchor="middle" x="1132.51" y="-88.4" font-family="Arial" font-size="10.00">uses</text>
+</g>
+<!-- AccountPictureService&#45;&gt;Account -->
+<g id="edge5" class="edge">
+<title>AccountPictureService-&gt;Account</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M1403.09,-58.96C1403.09,-71.95 1403.09,-88.54 1403.09,-104.52"/>
+<polygon fill="black" stroke="black" points="1403.09,-114.22 1398.59,-104.22 1403.09,-110.44 1403.09,-104.22 1403.09,-104.22 1403.09,-104.22 1403.09,-110.44 1407.59,-104.22 1403.09,-114.22"/>
+<text xml:space="preserve" text-anchor="middle" x="1413.66" y="-88.4" font-family="Arial" font-size="10.00">uses</text>
+</g>
+<!-- ImageDownloader -->
+<g id="node7" class="node">
+<title>ImageDownloader</title>
+<polygon fill="none" stroke="black" points="1718.36,-8.9 1718.36,-58.5 2109.83,-58.5 2109.83,-8.9 1718.36,-8.9"/>
+<text xml:space="preserve" text-anchor="middle" x="1914.09" y="-41.9" font-family="Arial" font-size="14.00">ImageDownloader</text>
+<polyline fill="none" stroke="black" points="1718.36,-33.7 2109.83,-33.7"/>
+<text xml:space="preserve" text-anchor="start" x="1726.36" y="-17.1" font-family="Arial" font-size="14.00">+ Download(imageUrl: const string&amp;): unsigned char* {static}</text>
+</g>
+</g>
+</svg>
